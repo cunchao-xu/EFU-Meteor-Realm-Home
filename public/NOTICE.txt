@@ -1,0 +1,40 @@
+# EFU · 流星之境 — 个人主页
+
+[访问主页](https://liuxing9284-home.pages.dev/) · [阅读博客](https://liuxing9284-blog.pages.dev/)
+
+基于 [imsyy/home](https://github.com/imsyy/home) 和 [NanoRocky/home 的 EFU 分支](https://github.com/NanoRocky/home/tree/EFU)。本站调整了入口、壁纸、头像和小屏布局。GPT 龙娘为 AI 辅助创作，角色设计参考 ZipZipPipe，见 [AI Girls Atlas](https://github.com/HABAI182/ai-girls-atlas/blob/main/characters/gpt/README.md)。另含洛天依《再声 Recall》与夏日插画，均非本站原创角色。
+
+## 版权、许可与权利反馈
+
+本项目是流星9284 维护的个人学习与展示版本，独立于上游团队及角色权利人。感谢原作者和贡献者。原项目名称与标识仅用于说明来源，不代表官方运营、合作或背书。
+
+- **代码**　保留上游 [MIT 许可证与版权声明](./LICENSE)。复制或再发布代码及其实质部分时请一并保留许可和版权文本。第三方组件按各自许可执行。
+- **内容与素材**　文章、截图、角色形象、壁纸、图标、字体及影音等权利归相应权利人所有。仓库公开不授予超出原许可的使用权。计划转载、改编或商用时请逐项核对来源和许可。
+- **异议处理**　如有遗漏署名、使用范围争议或疑似侵权，请通过下方反馈入口提供页面地址或文件路径、原始出处、权利关系说明与处理诉求。请勿公开证件、联系方式等敏感资料。收到反馈后将核查，视情况补正署名、暂停展示、替换或删除相关内容。
+- **使用风险**　代码按现状提供，部署前请自行检查外部接口、隐私设置、依赖安全和资源许可。非营利展示及收到通知后处理均不替代必要授权。
+
+[提交权利反馈](https://github.com/cunchao-xu/EFU-Meteor-Realm-Home/issues/new)
+
+
+MIT License
+
+Copyright (c) 2022 imsyy
+Copyright (c) 2024 NanoRocky
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

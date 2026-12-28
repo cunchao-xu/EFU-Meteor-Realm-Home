@@ -50,6 +50,7 @@
             {{ config.efua }}
           </a>
         </span>
+        <a href="/NOTICE.txt" target="_blank" rel="noopener"> · 版权与反馈</a>
         <!-- 站点备案 -->
         <span>
           <span v-if="siteIcp">
