@@ -17,7 +17,7 @@ export const storeState: MainState = {
   autoBGSwitchInterval: 2 as number, // 【开关】自动切换壁纸设置
   seasonalEffects: true, // 【开关】季节特效
   mourningMode: true, // 【开关】默哀模式
-  msgNameShow: false, // 【开关】信息区域显示自定义名而非原本的 URL
+  msgNameShow: true, // 【开关】信息区域显示自定义名而非原本的 URL
   siteStartShow: true, // 【开关】建站日期显示
   musicClick: true, // 【开关】音乐链接是否跳转
   musicBoxOpenState: false, // 【状态】音乐盒子开启状态
@@ -45,7 +45,7 @@ export const storeState: MainState = {
   playerLrcShow: true, // 【开关】是否显示底栏歌词
   footerBlur: true, // 【开关】底栏模糊
   footerProgressBar: true, // 【开关】是否显示底栏进度条
-  playerAutoplay: true, // 【开关】是否自动播放
+  playerAutoplay: false, // 【开关】是否自动播放
   playerLoop: "all", // 【开关】循环播放 "all", "one", "none"
   playerOrder: "random", // 【开关】循环顺序 "list", "random"
   webSpeech: true, // 【开关】网页语音交互总开关（包含播报歌名功能）

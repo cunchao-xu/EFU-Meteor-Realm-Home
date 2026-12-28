@@ -64,7 +64,7 @@ let bgRandom = 0;
 let bgRandomp = 0;
 let confUrlS = null;
 let sest = 0;
-let sBGCountN = null;
+let sBGCountN = 1;
 
 const getNonRepeatingRandom = (maxCount, storageKey) => {
   if (maxCount <= 1) return 1;
@@ -100,8 +100,11 @@ async function loadConfig() {
     bgImageCount = Math.max(data.bgImageCount, 1);
     bgImageCountP = Math.max(data.bgImageCountP, 1);
     if (sBGCountN != null && sBGCountN <= bgImageCount && sBGCountN > 0) {
-      bgRandom = sBGCountN;
-      bgRandomp = sBGCountN;
+      bgRandom = bgRandomp = Number(sBGCountN);
+      try {
+        localStorage.setItem("bgRandomHistory", JSON.stringify([bgRandom]));
+        localStorage.setItem("bgRandompHistory", JSON.stringify([bgRandomp]));
+      } catch {}
       sBGCountN = null;
       return true;
     } else {

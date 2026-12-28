@@ -282,7 +282,9 @@ const siteUrl = computed(() => {
   if (!/^https?:\/\//i.test(url)) {
     fullUrl = "https://" + url;
   }
-  fullUrl = fullUrl.replace(/^http:\/\//i, "https://");
+  if (!/^http:\/\/(localhost|127\.0\.0\.1)(:|\/|$)/i.test(fullUrl)) {
+    fullUrl = fullUrl.replace(/^http:\/\//i, "https://");
+  }
   try {
     const urlObj = new URL(fullUrl);
     return urlObj.toString();
