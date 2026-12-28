@@ -150,6 +150,7 @@ watch(
       padding-left: 22px;
       transform: translateY(-8px);
       font-family: "Pacifico-Regular";
+      text-shadow: 0 2px 12px rgba(39, 22, 68, 0.38);
 
       .bg {
         font-size: 5rem;
@@ -169,14 +170,17 @@ watch(
 
     @media (max-width: 768px) {
       .logo-img {
-        width: 100px;
+        width: min(24vw, 100px);
       }
 
       .name {
         height: 128px;
+        display: flex;
+        align-items: center;
+        padding-left: 12px;
 
         .bg {
-          font-size: 4.5rem;
+          font-size: clamp(2rem, 12vw, 4rem);
         }
       }
     }
@@ -205,6 +209,7 @@ watch(
         p {
           &:nth-of-type(1) {
             font-family: "Pacifico-Regular";
+      text-shadow: 0 2px 12px rgba(39, 22, 68, 0.38);
           }
         }
       }

@@ -48,7 +48,7 @@ export const storeState: MainState = {
   playerAutoplay: false, // 【开关】是否自动播放
   playerLoop: "all", // 【开关】循环播放 "all", "one", "none"
   playerOrder: "random", // 【开关】循环顺序 "list", "random"
-  webSpeech: true, // 【开关】网页语音交互总开关（包含播报歌名功能）
+  webSpeech: false, // 【开关】网页语音交互总开关（包含播报歌名功能）
   playerSpeechName: true, // 【开关】播报歌名
   playerTrLrc: true, // 【开关】翻译歌词显示开关
   playerTrLrcText: "", // 【缓存】当前翻译歌词

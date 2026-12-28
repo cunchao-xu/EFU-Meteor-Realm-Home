@@ -38,7 +38,7 @@
       "github": "Github: ",
       "update": "Update: ",
       "maintainedBy": "当前为酪灰维护版本。",
-      "title": "無名の主页"
+      "title": "流星之境"
     },
     "event": {
       "rightClickWarning": "为了浏览体验，本站禁用右键",
@@ -95,7 +95,7 @@
       "aMapFailedUseBackup": "高德天气接口获取失败，尝试调用备用接口",
       "tencentFailedUseAMap": "腾讯天气接口获取失败，尝试使用高德天气接口",
       "weatherFetchFailed": "天气信息获取失败：",
-      "weatherError": "天气信息获取失败",
+      "weatherError": "天气暂不可用",
       "weaUnknown": "未知天气",
       "windUnknown": "未知风级",
       "xiaomiIntf": "正在使用小米天气接口",
@@ -404,9 +404,9 @@
     },
     "hitokoto": {
       "openPlayer": "打开音乐播放器",
-      "failedToFetch": "一言获取失败",
+      "failedToFetch": "把今天解决的小问题，写成明天用得上的笔记。",
       "defaultText": "这里应该显示一句话",
-      "defaultFrom": "無名"
+      "defaultFrom": "流星之境"
     },
     "links": {
       "title": "网站列表"

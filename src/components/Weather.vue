@@ -19,7 +19,7 @@
     >
   </div>
   <div class="weather" v-else>
-    <span>{{ $t("console.weather.weatherFetchFailed").replace("：", "") }}</span>
+    <span>{{ $t("console.weather.weatherError") }}</span>
   </div>
 </template>
 
@@ -201,7 +201,7 @@ const getWeatherData = async () => {
     }
   } catch (error) {
     console.error(t("console.weather.weatherFetchFailed") + error);
-    onError(t("console.weather.weatherFetchFailed").replace("：", ""));
+    onError(t("console.weather.weatherError"));
     if (store.webSpeech) {
       stopSpeech();
       SpeechLocal("天气加载失败.mp3");
